@@ -15,6 +15,22 @@ Smart Energy Consumption Dashboard is an **end-to-end AI-powered energy manageme
 
 ---
 
+<img width="800" height="587" alt="Screenshot 2026-12-17 213141" src="https://github.com/user-attachments/assets/f1e4c424-34ef-4178-993b-5996f823f904" />
+
+<img width="797" height="525" alt="Screenshot 2026-12-17 213147" src="https://github.com/user-attachments/assets/dd8e35d5-c08d-4322-9425-ec4f3b1be3bd" />
+
+
+<img width="910" height="703" alt="Screenshot 2026-12-17 213209" src="https://github.com/user-attachments/assets/c5c6c1de-3910-4bc3-8ff3-afeeb9681e4d" />
+
+<img width="921" height="457" alt="Screenshot 2026-12-17 213202" src="https://github.com/user-attachments/assets/a2818967-e83b-4cda-b901-813000e0da3b" />
+
+<img width="842" height="493" alt="Screenshot 2026-12-17 213216" src="https://github.com/user-attachments/assets/6b887a46-7be3-4fc4-833c-4b2d9cb69363" />
+
+
+
+
+
+
 ## 🧠 Technologies Used
 
 ### Machine Learning & AI
